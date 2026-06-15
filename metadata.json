@@ -1,0 +1,6 @@
+{
+  "name": "ABDM Compliance Healthcare Portal",
+  "description": "An ABDM-integrated, DPDPA-compliant, and Telemedicine-compliant healthcare booking portal with Redis-like concurrency locks and FHIR R4 clinical formatting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
